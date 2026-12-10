@@ -1,19 +1,8 @@
 {
  "parish": "Burs pastorat",
- "updated": "2026-12-08T14:41:00.394Z",
+ "updated": "2026-12-10T18:35:27.221Z",
  "source": "https://www.svenskakyrkan.se/burs",
  "events": [
-  {
-   "id": "9c058be68a0e47ac863574171de7f8bc",
-   "title": "Hållplats Burs",
-   "start": "2026-12-09T14:00:00+01:00",
-   "end": "2026-12-09T16:00:00+01:00",
-   "place": "Burs prästgårdskapell",
-   "categories": [
-    "Mötas och umgås"
-   ],
-   "text": ""
-  },
   {
    "id": "590f5a5b634847fd827a5876f01838a5",
    "title": "Högmässa",
