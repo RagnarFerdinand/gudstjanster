@@ -1,19 +1,8 @@
 {
  "parish": "Burs pastorat",
- "updated": "2026-12-10T18:35:27.221Z",
+ "updated": "2026-12-14T19:42:14.860Z",
  "source": "https://www.svenskakyrkan.se/burs",
  "events": [
-  {
-   "id": "590f5a5b634847fd827a5876f01838a5",
-   "title": "Högmässa",
-   "start": "2026-12-13T11:00:00+01:00",
-   "end": "2026-12-13T12:00:00+01:00",
-   "place": "Burs kyrka",
-   "categories": [
-    "Gudstjänst och mässa"
-   ],
-   "text": "Efter högmässan är det kyrkkaffe."
-  },
   {
    "id": "cdeb3f51af4044a3950bc0e1afd66751",
    "title": "Högmässa",
