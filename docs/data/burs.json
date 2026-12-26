@@ -1,19 +1,8 @@
 {
  "parish": "Burs pastorat",
- "updated": "2026-12-25T10:50:46.136Z",
+ "updated": "2026-12-26T10:20:56.633Z",
  "source": "https://www.svenskakyrkan.se/burs",
  "events": [
-  {
-   "id": "6548354ae2e34030b48fd944b3fb1c02",
-   "title": "Julotta",
-   "start": "2026-12-25T07:00:00+01:00",
-   "end": "2026-12-25T08:00:00+01:00",
-   "place": "Lau kyrka",
-   "categories": [
-    "Gudstjänst och mässa"
-   ],
-   "text": ""
-  },
   {
    "id": "82e6a12897d74e3fab9cf5b3adc27157",
    "title": "Vi sjunger julpsalmer",
