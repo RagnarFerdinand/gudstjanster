@@ -1,19 +1,8 @@
 {
  "parish": "Burs pastorat",
- "updated": "2026-12-26T10:20:56.633Z",
+ "updated": "2026-12-27T10:31:28.861Z",
  "source": "https://www.svenskakyrkan.se/burs",
  "events": [
-  {
-   "id": "82e6a12897d74e3fab9cf5b3adc27157",
-   "title": "Vi sjunger julpsalmer",
-   "start": "2026-12-26T18:00:00+01:00",
-   "end": "2026-12-26T19:00:00+01:00",
-   "place": "Stånga kyrka",
-   "categories": [
-    "Musik och kör"
-   ],
-   "text": "Vi sjunger julens älskade psalmer. Kören medverkar."
-  },
   {
    "id": "7d0901029cd84e128cd4d5f6d2f08460",
    "title": "Högmässa",
