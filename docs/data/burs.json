@@ -1,19 +1,8 @@
 {
  "parish": "Burs pastorat",
- "updated": "2026-12-27T10:31:28.861Z",
+ "updated": "2026-12-28T11:55:36.645Z",
  "source": "https://www.svenskakyrkan.se/burs",
  "events": [
-  {
-   "id": "7d0901029cd84e128cd4d5f6d2f08460",
-   "title": "Högmässa",
-   "start": "2026-12-27T11:00:00+01:00",
-   "end": "2026-12-27T12:00:00+01:00",
-   "place": "Burs kyrka",
-   "categories": [
-    "Gudstjänst och mässa"
-   ],
-   "text": ""
-  },
   {
    "id": "6554b9a28abb4ce699d9b86a973aab65",
    "title": "Nyårsbön med kimbning",
